@@ -1,15 +1,15 @@
 {
- "generated_at": "2026-12-10T10:47:44+00:00",
+ "generated_at": "2026-12-11T11:52:35+00:00",
  "forecasts": [
   {
    "ticker": "NFLX",
    "file": "NFLX.json",
-   "generated_at": "2026-12-10T10:46:00+00:00",
-   "last_date": "2026-12-09",
-   "last_close": 59.94,
+   "generated_at": "2026-12-11T11:52:23+00:00",
+   "last_date": "2026-12-10",
+   "last_close": 59.99,
    "horizon": 20,
-   "ensemble_median_end_pct": 13.56,
-   "ensemble_prob_up": 0.938,
+   "ensemble_median_end_pct": 12.6,
+   "ensemble_prob_up": 0.875,
    "agree": true,
    "earnings_date": "2027-01-19",
    "earnings_in_window": false
@@ -17,12 +17,12 @@
   {
    "ticker": "NVDA",
    "file": "NVDA.json",
-   "generated_at": "2026-12-10T10:41:13+00:00",
-   "last_date": "2026-12-09",
-   "last_close": 132.82,
+   "generated_at": "2026-12-11T11:47:42+00:00",
+   "last_date": "2026-12-10",
+   "last_close": 125.57,
    "horizon": 20,
-   "ensemble_median_end_pct": 16.78,
-   "ensemble_prob_up": 0.85,
+   "ensemble_median_end_pct": 21.22,
+   "ensemble_prob_up": 0.775,
    "agree": true,
    "earnings_date": "2027-02-24",
    "earnings_in_window": false
@@ -30,12 +30,12 @@
   {
    "ticker": "ORCL",
    "file": "ORCL.json",
-   "generated_at": "2026-12-10T10:47:32+00:00",
-   "last_date": "2026-12-09",
-   "last_close": 99.35,
+   "generated_at": "2026-12-11T11:46:07+00:00",
+   "last_date": "2026-12-10",
+   "last_close": 96.76,
    "horizon": 20,
-   "ensemble_median_end_pct": 13.75,
-   "ensemble_prob_up": 0.762,
+   "ensemble_median_end_pct": 16.5,
+   "ensemble_prob_up": 0.75,
    "agree": false,
    "earnings_date": "2026-12-14",
    "earnings_in_window": true
@@ -43,14 +43,14 @@
   {
    "ticker": "VST",
    "file": "VST.json",
-   "generated_at": "2026-12-10T10:41:28+00:00",
-   "last_date": "2026-12-09",
-   "last_close": 137.04,
+   "generated_at": "2026-12-11T11:52:24+00:00",
+   "last_date": "2026-12-10",
+   "last_close": 131.62,
    "horizon": 20,
-   "ensemble_median_end_pct": 3.71,
-   "ensemble_prob_up": 0.588,
+   "ensemble_median_end_pct": 7.84,
+   "ensemble_prob_up": 0.65,
    "agree": true,
-   "earnings_date": null,
+   "earnings_date": "2027-02-25",
    "earnings_in_window": false
   }
  ],
