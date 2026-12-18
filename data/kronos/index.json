@@ -1,15 +1,15 @@
 {
- "generated_at": "2026-12-17T02:49:44+00:00",
+ "generated_at": "2026-12-18T01:47:11+00:00",
  "forecasts": [
   {
    "ticker": "NFLX",
    "file": "NFLX.json",
-   "generated_at": "2026-12-17T02:49:13+00:00",
+   "generated_at": "2026-12-18T01:46:45+00:00",
    "last_date": "2026-12-16",
    "last_close": 59.6,
    "horizon": 20,
-   "ensemble_median_end_pct": 16.95,
-   "ensemble_prob_up": 0.9,
+   "ensemble_median_end_pct": 15.67,
+   "ensemble_prob_up": 0.912,
    "agree": false,
    "earnings_date": "2027-01-21",
    "earnings_in_window": false
@@ -17,12 +17,12 @@
   {
    "ticker": "NVDA",
    "file": "NVDA.json",
-   "generated_at": "2026-12-17T02:49:01+00:00",
+   "generated_at": "2026-12-18T01:44:30+00:00",
    "last_date": "2026-12-16",
    "last_close": 123.28,
    "horizon": 20,
-   "ensemble_median_end_pct": 20.96,
-   "ensemble_prob_up": 0.85,
+   "ensemble_median_end_pct": 21.51,
+   "ensemble_prob_up": 0.775,
    "agree": true,
    "earnings_date": "2027-02-24",
    "earnings_in_window": false
@@ -30,12 +30,12 @@
   {
    "ticker": "ORCL",
    "file": "ORCL.json",
-   "generated_at": "2026-12-17T02:48:49+00:00",
+   "generated_at": "2026-12-18T01:44:15+00:00",
    "last_date": "2026-12-16",
    "last_close": 112.42,
    "horizon": 20,
-   "ensemble_median_end_pct": 8.31,
-   "ensemble_prob_up": 0.6,
+   "ensemble_median_end_pct": 2.9,
+   "ensemble_prob_up": 0.588,
    "agree": false,
    "earnings_date": "2027-03-11",
    "earnings_in_window": false
@@ -43,12 +43,12 @@
   {
    "ticker": "VST",
    "file": "VST.json",
-   "generated_at": "2026-12-17T02:45:35+00:00",
+   "generated_at": "2026-12-18T01:43:35+00:00",
    "last_date": "2026-12-16",
    "last_close": 130.27,
    "horizon": 20,
-   "ensemble_median_end_pct": 6.48,
-   "ensemble_prob_up": 0.637,
+   "ensemble_median_end_pct": 6.37,
+   "ensemble_prob_up": 0.65,
    "agree": true,
    "earnings_date": "2027-02-25",
    "earnings_in_window": false
